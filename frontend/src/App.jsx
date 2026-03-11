@@ -1,4 +1,4 @@
-import { Code2, Building2, HardHat, Cog, ShieldCheck, Mail, Phone, MapPin, ChevronRight, Menu, X } from 'lucide-react';
+import { Code2, Building2, HardHat, Cog, ShieldCheck, Mail, Phone, MapPin, ChevronRight, Menu, X, Instagram } from 'lucide-react';
 import { useState } from 'react';
 import './App.css';
 
@@ -297,8 +297,22 @@ function App() {
                     <div className="flex items-start gap-4">
                       <Phone className="text-amber-500 shrink-0 mt-1" size={24} />
                       <div>
-                        <div className="text-sm font-semibold text-neutral-500 uppercase tracking-wider mb-1">Telefone / WhatsApp</div>
-                        <a href="tel:+5511915135005" className="text-lg font-medium hover:text-amber-400 transition-colors">+55 11 91513-5005</a>
+                        <div className="text-sm font-semibold text-neutral-500 uppercase tracking-wider mb-3">Telefones e WhatsApp</div>
+                        
+                        <div className="mb-3">
+                          <div className="text-xs text-neutral-400">WhatsApp da Perfecta</div>
+                          <a href="https://wa.me/5511915746591" className="text-base font-medium hover:text-amber-400 transition-colors block">+55 11 91574-6591</a>
+                        </div>
+                        
+                        <div className="mb-3">
+                          <div className="text-xs text-neutral-400">Fixo da Perfecta</div>
+                          <a href="tel:+551123675954" className="text-base font-medium hover:text-amber-400 transition-colors block">+55 11 2367-5954</a>
+                        </div>
+
+                        <div>
+                          <div className="text-xs text-neutral-400">Fixo da Fumagalli Contabilidade</div>
+                          <a href="tel:+551123623525" className="text-base font-medium hover:text-amber-400 transition-colors block">+55 11 2362-3525</a>
+                        </div>
                       </div>
                     </div>
                     
@@ -321,6 +335,14 @@ function App() {
                         <div className="text-sm font-semibold text-neutral-500 uppercase tracking-wider mb-1">Site & Legal</div>
                         <a href="https://grupoperfecta.com.br" className="block text-neutral-300 hover:text-amber-400 transition-colors text-sm mb-1">grupoperfecta.com.br</a>
                         <p className="text-neutral-500 text-sm">CNPJ: 11.098.625/0001-54</p>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start gap-4">
+                      <Instagram className="text-amber-500 shrink-0 mt-1" size={24} />
+                      <div>
+                        <div className="text-sm font-semibold text-neutral-500 uppercase tracking-wider mb-1">Redes Sociais</div>
+                        <a href="https://www.instagram.com/perfecta_adm/" target="_blank" rel="noopener noreferrer" className="block text-neutral-300 hover:text-amber-400 transition-colors text-sm mb-1">@perfecta_adm</a>
                       </div>
                     </div>
                   </div>
@@ -374,7 +396,7 @@ function App() {
 
       {/* Floating WhatsApp Button */}
       <a 
-        href="https://wa.me/5511915135005?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20as%20soluções%20da%20Perfecta." 
+        href="https://wa.me/5511915746591?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20as%20soluções%20da%20Perfecta." 
         target="_blank" 
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform z-50 flex items-center justify-center group"
